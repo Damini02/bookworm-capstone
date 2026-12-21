@@ -1,0 +1,37 @@
+# ============================================================
+# Book Worm — E-Commerce Bookstore .gitignore
+# ============================================================
+
+# Maven / Java
+backend/target/
+*.class
+*.jar
+*.war
+
+# Node / npm
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Environment / Secrets — NEVER commit these
+.env
+.env.local
+.env.*.local
+frontend/.env.local
+frontend/.env.production
+backend/.env
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
